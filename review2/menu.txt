@@ -1,0 +1,6 @@
+MENU
+Pizza
+Tea
+Burger
+Coffee
+Dessert
